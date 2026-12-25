@@ -3,7 +3,6 @@
 #include <string>
 #include "src/render/OS-ImGui_External.h"
 
-// Cheat settings
 namespace Settings {
     bool Boxxy = true;
     bool Box = true;
