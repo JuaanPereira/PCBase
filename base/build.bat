@@ -9,7 +9,7 @@ set "SOURCES=main.cpp .\src\render\*.cpp .\src\imgui\*.cpp"
 set "LIBS=d3d11.lib dwmapi.lib"
 set "CFLAGS=/EHsc /O2 /MT"
 
-cl %CFLAGS% %INCLUDES% %SOURCES% %LIBS% /Fe:CheatBase.exe
+cl %CFLAGS% %INCLUDES% %SOURCES% %LIBS% /Fe:Colourito.exe
 
 if %errorlevel% neq 0 (
     echo Compilation failed!
