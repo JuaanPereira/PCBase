@@ -9,7 +9,6 @@ set "SOURCES=main.cpp .\src\render\*.cpp .\src\imgui\*.cpp"
 set "LIBS=d3d11.lib dwmapi.lib"
 set "CFLAGS=/EHsc /O2 /MT"
 
-echo Compiling AI Cheat Base...
 cl %CFLAGS% %INCLUDES% %SOURCES% %LIBS% /Fe:CheatBase.exe
 
 if %errorlevel% neq 0 (
@@ -18,5 +17,5 @@ if %errorlevel% neq 0 (
     exit /b %errorlevel%
 )
 
-echo Success! CheatBase.exe created.
+echo Success!
 pause
